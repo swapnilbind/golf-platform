@@ -27,7 +27,7 @@
 
 ## 🎥 Demo Video
 
-(Add video link if available)
+[Demo Video](https://drive.google.com/drive/folders/12EYoAGj5Fq-9AnjH2I5M_50BKkFsEKwU?usp=sharing)
 
 ---
 
